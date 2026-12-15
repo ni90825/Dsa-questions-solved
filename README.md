@@ -14,7 +14,7 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 
 | Sheet | Progress | Solved |
 |---|---|--:|
-| Striver's A2Z Sheet | `░░░░░░░░░░░░░░░░░░░░` 1% | **3** / 406 |
+| Striver's A2Z Sheet | `░░░░░░░░░░░░░░░░░░░░` 2% | **8** / 406 |
 
 ## Browse
 
