@@ -2,7 +2,7 @@
 
 Every accepted solution from LeetCode and GeeksforGeeks, committed automatically by [SyncLeetX](https://chromewebstore.google.com/detail/syncleetx/dcnjkjgbpogajgdcbafclhmgeobkjlan).
 
-<img src="assets/syncleetx-card.svg" alt="niteshbo6c9v DSA progress: 1-day streak, 0 LeetCode and 1 GeeksforGeeks problems solved" width="100%">
+<img src="assets/syncleetx-card.svg" alt="niteshbo6c9v DSA progress: 0-day streak, 0 LeetCode and 1 GeeksforGeeks problems solved" width="100%">
 
 ## Recently solved
 
@@ -14,7 +14,7 @@ Every accepted solution from LeetCode and GeeksforGeeks, committed automatically
 
 | Sheet | Progress | Solved |
 |---|---|--:|
-| Striver's A2Z Sheet | `░░░░░░░░░░░░░░░░░░░░` 2% | **8** / 406 |
+| Striver's A2Z Sheet | `█░░░░░░░░░░░░░░░░░░░` 4% | **18** / 406 |
 
 ## Browse
 
